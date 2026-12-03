@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mappa Interattiva Campus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Navigazione Campus</h1>
+    <p>Seleziona partenza e destinazione per calcolare il percorso più breve</p>
+  </header>
+
+  <section class="controlli">
+    <div class="controllo-gruppo">
+      <label for="select-partenza">Partenza:</label>
+      <select id="select-partenza">
+        <option value="">-- Seleziona partenza --</option>
+      </select>
+    </div>
+
+    <div class="controllo-gruppo">
+      <label for="select-destinazione">Destinazione:</label>
+      <select id="select-destinazione">
+        <option value="">-- Seleziona destinazione --</option>
+      </select>
+    </div>
+  </section>
+
+  <main id="contenitore-mappa"></main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

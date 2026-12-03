@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.controlli {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  background: #ffffff;
+  padding: 16px 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.controllo-gruppo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+#contenitore-mappa {
+  width: 100%;
+  max-width: 850px;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Regola in style.css: commenta o decommenta display per mostrare/nascondere gli snodi */
+#layer-snodi {
+  /* display: none; */
+}
+
+/* Evidenziazione edifici selezionati */
+.edificio rect {
+  transition: all 0.25s ease;
+}
+
+.edificio.partenza rect {
+  stroke: #16a34a;
+  stroke-width: 4;
+  filter: drop-shadow(0 0 6px rgba(22, 163, 74, 0.5));
+}
+
+.edificio.destinazione rect {
+  stroke: #dc2626;
+  stroke-width: 4;
+  filter: drop-shadow(0 0 6px rgba(220, 38, 38, 0.5));
+}
+
+/* Animazione serpentina del percorso */
+.percorso-animato {
+  fill: none;
+  stroke: #2563eb;
+  stroke-width: 5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 12 8;
+  animation: scorriPercorso 1s linear infinite;
+}
+
+@keyframes scorriPercorso {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
