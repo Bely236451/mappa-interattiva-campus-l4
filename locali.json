@@ -2,7 +2,7 @@
   { "id": "edificio-uffici", "nome": "Uffici Segreteria" },
   { "id": "edificio-aule", "nome": "Aule Didattiche" },
   { "id": "edificio-mensa", "nome": "Mensa Campus" },
-  { "id": "edificio-biblioteca", "nome": "Biblioteca Centrale" },
+  { "id": "edificio-vicepresidenza", "nome": "Vicepresidenza" },
   { "id": "edificio-laboratori", "nome": "Laboratori Informatici" },
   { "id": "edificio-palestra", "nome": "Palestra" }
 ]

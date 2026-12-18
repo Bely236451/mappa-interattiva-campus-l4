@@ -12,6 +12,8 @@
     <rect id="percorso-est" x="570" y="80" width="50" height="440" fill="#d1d5db" rx="4" />
   </g>
 
+  <g id="layer-navigazione"></g>
+
   <!-- LAYER 3: EDIFICI E LOCALI -->
   <g id="layer-edifici">
     <!-- Uffici (Ovest - Alto) -->
@@ -33,9 +35,9 @@
     </g>
 
     <!-- Locale Personalizzato: Biblioteca (Centro - Basso) -->
-    <g id="edificio-biblioteca" class="edificio">
+    <g id="edificio-vicepresidenza" class="edificio">
       <rect x="380" y="350" width="110" height="90" rx="8" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2" />
-      <text x="435" y="400" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4c1d95">Biblioteca</text>
+      <text x="435" y="400" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#4c1d95">Vicepresidenza</text>
     </g>
 
     <!-- Laboratori (Est - Alto) -->
@@ -52,7 +54,7 @@
   </g>
 
   <!-- LAYER 4: PERCORSO ANIMATO (popolato via JS) -->
-  <g id="layer-navigazione"></g>
+  
 
   <!-- LAYER 5: SNODI STRADALI E DI ACCESSO -->
   <g id="layer-snodi">
@@ -60,7 +62,7 @@
     <circle id="snodo-uffici" cx="205" cy="150" r="4" fill="#dc2626" />
     <circle id="snodo-aule" cx="205" cy="430" r="4" fill="#dc2626" />
     <circle id="snodo-mensa" cx="310" cy="300" r="4" fill="#dc2626" />
-    <circle id="snodo-biblioteca" cx="435" cy="300" r="4" fill="#dc2626" />
+    <circle id="snodo-vicepresidenza" cx="435" cy="300" r="4" fill="#dc2626" />
     <circle id="snodo-laboratori" cx="595" cy="150" r="4" fill="#dc2626" />
     <circle id="snodo-palestra" cx="595" cy="430" r="4" fill="#dc2626" />
 

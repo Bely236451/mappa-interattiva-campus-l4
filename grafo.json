@@ -24,18 +24,18 @@
   "snodo-mensa": {
     "edificio-mensa": 30,
     "snodo-incrocio-ovest": 105,
-    "snodo-biblioteca": 125
+    "snodo-vicepresidenza": 125
   },
-  "edificio-biblioteca": {
-    "snodo-biblioteca": 30
+  "edificio-vicepresidenza": {
+    "snodo-vicepresidenza": 30
   },
-  "snodo-biblioteca": {
-    "edificio-biblioteca": 30,
+  "snodo-vicepresidenza": {
+    "edificio-vicepresidenza": 30,
     "snodo-mensa": 125,
     "snodo-incrocio-est": 160
   },
   "snodo-incrocio-est": {
-    "snodo-biblioteca": 160,
+    "snodo-vicepresidenza": 160,
     "snodo-laboratori": 150,
     "snodo-palestra": 130
   },
